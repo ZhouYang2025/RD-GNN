@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.key
+*.pt
+*.pth
+outputs/*
+!outputs/.gitkeep
